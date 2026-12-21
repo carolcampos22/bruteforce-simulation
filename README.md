@@ -24,8 +24,6 @@ Cada cenário foi executado, documentado e analisado, incluindo os comandos util
 │   ├── ataque_ftp_medusa.sh
 │   ├── ataque_dvwa_medusa.sh
 │   └── ataque_smb_spray_medusa.sh
-└── images/
-    └── (capturas de tela das execuções)
 ```
 
 ## Aviso importante
